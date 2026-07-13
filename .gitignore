@@ -1,0 +1,4 @@
+# Plaintext source stays local — the repo only ever holds the encrypted build.
+aall-2026-schedule.html
+events.json
+.DS_Store
